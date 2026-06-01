@@ -80,7 +80,7 @@ OrthoFusion/
 
 ### 1️⃣ Clone the repo
 ```bash
-git clone git@gitlab.kws.de:genediscovery/orthofusion.git
+git clone git@github.com:GokulPrakashK98/OrthoFusion.git
 cd OrthoFusion
 ```
 ### 2️⃣ Set up Python environment
