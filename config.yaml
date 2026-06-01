@@ -1,0 +1,50 @@
+# ============================================================
+# 🧬 OrthoFusion Configuration File
+# ============================================================
+
+# Directories
+code_dir: /mnt/hpc-scratch/hpc-rd-knowledgedisc/fede/GitLab/orthofusion
+work_dir: /mnt/hpc-scratch/hpc-rd-knowledgedisc/fede/KWS_OrthoFusion_fullRun_withBC
+
+input_dir: inputs
+embedding_dir: embeddings
+foldseekdb_dir: foldseekdb
+foldseekalign_dir: foldseek_align
+tmp_dir: tmp
+
+results_dir: results
+scripts_dir: scripts
+logs_dir: logs
+env_path: /mnt/beegfs/scratch/hpc-bioinf/fede/CONDA_ENV/orthofusion
+protT5_dir: /mnt/hpc-scratch/hpc-rd-knowledgedisc/ai_models/prostt5
+foldseek_model: /mnt/hpc-scratch/hpc-rd-knowledgedisc/ai_models/prostt5_out
+
+# Basic parameters
+num_threads: 8
+use_gpu: False
+
+# Milvus parameters
+milvus_host: 127.0.0.1
+milvus_port: 19530
+collection: full_run
+model: prott5
+init_milvusdb: False
+
+# RBH parameters
+seed_topk: 1
+neighborhood_topk: 20
+coverage_cutoff: 0.20
+overlap_cutoff: 0.30
+min_bitscore: 40
+
+# In-paralog parameters
+alpha_strength: 5.0
+rho_threshold: 0.90
+tau_threshold: 0.70
+confidence_cutoff: 0.05
+enable_bestcross: True
+max_task_per_worker: 5
+postprocess_topk: 50
+fasta_ext: fasta
+sep: "\t"
+
